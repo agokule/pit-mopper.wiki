@@ -40,8 +40,10 @@
 
 ### Other Files
 
-| Path To File                           | Purpose                                                                               |
-| -------------------------------------- | ------------------------------------------------------------------------------------- |
-| ./data/fonts/DSEG7ClassicMini-Bold.ttf | A font used by the `Square` class. [DSEG Font](https://www.keshikan.net/fonts-e.html) |
-| ./data/images/windows_icon.ico         | The logo for Pit Mopper on Windows                                                    |
-| ./data/images/linux_icon.xbm           | The logo for Pit Mopper on Linux                                                      |
+| Path To File                            | Purpose                                                                               |
+| --------------------------------------- | ------------------------------------------------------------------------------------- |
+| ./data/fonts/DSEG7ClassicMini-Bold.ttf  | A font used by the `Square` class. [DSEG Font](https://www.keshikan.net/fonts-e.html) |
+| ./data/images/windows_icon.ico          | The logo for Pit Mopper on Windows                                                    |
+| ./data/images/windows_icon_darkmode.ico | The logo for Pit Mopper in darkmode for windows                                       |
+| ./data/images/linux_icon.xbm            | The logo for Pit Mopper on Linux                                                      |
+| ./data/images/linux_icon_darkmode.ico   | The logo for Pit Mopper in darkmode for Linux                                         |
