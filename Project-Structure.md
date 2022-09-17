@@ -14,7 +14,7 @@
 | Path To File       | Purpose                                                                                    |
 | ------------------ | ------------------------------------------------------------------------------------------ |
 | ./Pit Mopper.py    | Main Python file, run it to play the game                                                  |
-| ./setup.py         | Python Script which compiles program to an EXE                                             |
+| ./compile.py       | Python Script which compiles program to an EXE                                             |
 | ./server.py        | Going to be the server for online multiplayer games                                        |
 | ./requirements.txt | List of modules required. Simply use `pip install -r requirements.txt` to install them all |
 | ./LICENSE.txt      | The License for Pit Mopper                                                                 |
