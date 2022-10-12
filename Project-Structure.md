@@ -25,7 +25,6 @@
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | ./Scripts/app.py            | Defines the `App` class                                                                                                             |
 | ./Scripts/base_logger.py    | Defines the `init_logger` function which initializes the `logging` module                                                           |
-| ./Scripts/console_window.py | Defines `get_console`, `show_console`, and `hide_console` functions, credits to [SO](https://stackoverflow.com/a/43314117)          |
 | ./Scripts/constants.py      | Defines lots of constants and variables used by almost all of the files                                                             |
 | ./Scripts/custom_menubar.py | Has the `CustomMenuBar` class which was taken and edited from [SO](https://stackoverflow.com/a/63208829)                            |
 | ./Scripts/functions.py      | Defines many functions used by most files                                                                                           |
