@@ -12,7 +12,7 @@ These Shortcuts can be used anywhere except sometimes in a game
 | Ctrl + U | Checks for updates                                                   | v1.2.0        |
 | Ctrl + Q | Quits Pit Mopper, same as just clicking the "X" button on the window | v1.2.0        |
 | Ctrl + D | Enables/Disables Dark Mode                                           | v1.2.0        |
-| Ctrl + X | Shows/Hides Console window                                           | v1.4.0        |
+| Ctrl + X | Shows/Hides Console window (this was removed in v2.0.0)              | v1.4.0        |
 
 ## Single Player Shortcuts
 
